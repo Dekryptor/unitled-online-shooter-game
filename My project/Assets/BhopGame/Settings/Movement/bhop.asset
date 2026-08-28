@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac135aa5d71c5c04684a4d5e2ac3514a, type: 3}
+  m_Name: bhop
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Movement.SourceMovementConfig
+  DisplayName: bhop
+  Gravity: 800
+  MaxSpeed: 320
+  RunSpeed: 250
+  Accelerate: 5.5
+  AirAccelerate: 100
+  Friction: 5.2
+  StopSpeed: 80
+  AirMaxWishSpeed: 36
+  MaxVelocity: 3500
+  JumpImpulse: 301.993
+  AutoHop: 1
+  StandingHullSize: {x: 32, y: 72, z: 32}
+  DuckedHullSize: {x: 32, y: 54, z: 32}
+  EyeHeight: 64
+  DuckedEyeHeight: 46
+  DuckSpeedMultiplier: 0.34
+  GroundNormalThreshold: 0.7
+  StepHeight: 18
+  NonJumpVelocity: 140
+  MaxBumps: 4
+  AirSurfaceFriction: 0.25
+  EnableLadders: 1
+  LadderClimbSpeed: 200
+  LadderPushOffSpeed: 270
+  Tickrate: 128

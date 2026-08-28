@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c1df2e6f8f3bd04498f95a5a15457a5, type: 3}
+  m_Name: MapRotation
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Maps.MapRotation
+  Maps:
+  - {fileID: 11400000, guid: 69ccea2a6304ae44a8d20c8b6f6fea8d, type: 2}
+  - {fileID: 11400000, guid: 7db9bf2fde8eb644897e708bf5562c15, type: 2}
+  - {fileID: 11400000, guid: 9976ddd8dc9fbc94a8e9a0bb496fc4f7, type: 2}
+  - {fileID: 11400000, guid: adfc91861e64cf84d89b5d0605f1b83f, type: 2}
+  - {fileID: 11400000, guid: 073bd9ed460627e47b5feb349887cac7, type: 2}
+  - {fileID: 11400000, guid: 5a57cc499de28424fb1a64c3bacf5383, type: 2}
+  - {fileID: 11400000, guid: 4494aa20212e6ce47ada1425f61153c5, type: 2}
+  - {fileID: 11400000, guid: 6d6552dee1991724eb81fa1c6e2beeaa, type: 2}
+  - {fileID: 11400000, guid: 7131acb3c77bd414d85d07861d9c352a, type: 2}
+  - {fileID: 11400000, guid: f58b13a522bcd154a8c053364c1fb7ac, type: 2}
+  Loop: 1

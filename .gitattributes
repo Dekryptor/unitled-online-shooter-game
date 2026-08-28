@@ -1,0 +1,23 @@
+* text=auto eol=lf
+
+*.cs        text diff=csharp
+*.md        text
+*.shader    text
+*.unity     text
+*.prefab    text
+*.asset     text
+*.mat       text
+
+*.bsp       binary
+*.wad       binary
+*.tga       binary
+*.png       binary
+*.jpg       binary
+*.dll       binary
+*.fbx       binary
+*.rar       binary
+*.zip       binary
+*.wav       binary
+*.mp3       binary
+*.spr       binary
+*.mdl       binary

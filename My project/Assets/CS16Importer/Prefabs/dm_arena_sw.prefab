@@ -1,0 +1,5006 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &567653175543137820
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2261367884596266471}
+  - component: {fileID: 1844452569107449119}
+  - component: {fileID: 5383298315979185287}
+  m_Layer: 0
+  m_Name: light_40
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2261367884596266471
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 567653175543137820}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -160, y: -176, z: -1648}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 274617183295681114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!108 &1844452569107449119
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 567653175543137820}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 2
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 0.47058824
+  m_Range: 160
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!114 &5383298315979185287
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 567653175543137820}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: light
+  TargetName: 
+  Target: 
+  EntityIndex: 40
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -160 -1648 -176
+  - Key: _fade
+    Value: 1.0
+  - Key: _light
+    Value: 255 255 255 80
+  - Key: classname
+    Value: light
+--- !u!1 &599818660667895935
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1399511078964706165}
+  - component: {fileID: 5726440551926622095}
+  m_Layer: 0
+  m_Name: player_weaponstrip_26
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1399511078964706165
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 599818660667895935}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -128, y: 192, z: -1344}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2277499798688494482}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5726440551926622095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 599818660667895935}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: player_weaponstrip
+  TargetName: strip
+  Target: 
+  EntityIndex: 26
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -128 -1344 192
+  - Key: weapon_awp
+    Value: 0.1
+  - Key: weapon_sg550
+    Value: 0.1
+  - Key: weapon_g3sg1
+    Value: 0.1
+  - Key: targetname
+    Value: strip
+  - Key: classname
+    Value: player_weaponstrip
+--- !u!1 &709951405142752484
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6325995179970689645}
+  - component: {fileID: 6590359901682965375}
+  - component: {fileID: 6132892121944842040}
+  - component: {fileID: 4618589279726926949}
+  - component: {fileID: 8314198485217628083}
+  m_Layer: 0
+  m_Name: func_breakable_37
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 86
+  m_IsActive: 1
+--- !u!4 &6325995179970689645
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709951405142752484}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2833814939405560014}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &6590359901682965375
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709951405142752484}
+  m_Mesh: {fileID: -5530987989181822264, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!23 &6132892121944842040
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709951405142752484}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 0
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 4f402b665460d54428565e302de33181, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &4618589279726926949
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709951405142752484}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 7416212376287908379, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!114 &8314198485217628083
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709951405142752484}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: func_breakable
+  TargetName: stiklas
+  Target: 
+  EntityIndex: 37
+  BrushModelIndex: 9
+  Keys:
+  - Key: model
+    Value: '*9'
+  - Key: targetname
+    Value: stiklas
+  - Key: health
+    Value: 1
+  - Key: rendermode
+    Value: 5
+  - Key: rendercolor
+    Value: 0 0 0
+  - Key: renderamt
+    Value: 190
+  - Key: classname
+    Value: func_breakable
+--- !u!1 &950074372081850819
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6134465572324581002}
+  - component: {fileID: 6530526457120810912}
+  - component: {fileID: 3638261813059603036}
+  - component: {fileID: 7314939966807657683}
+  m_Layer: 0
+  m_Name: func_buyzone_27
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 86
+  m_IsActive: 1
+--- !u!4 &6134465572324581002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 950074372081850819}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4751515718042896310}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6530526457120810912
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 950074372081850819}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: func_buyzone
+  TargetName: 
+  Target: 
+  EntityIndex: 27
+  BrushModelIndex: 1
+  Keys:
+  - Key: model
+    Value: '*1'
+  - Key: zhlt_invisible
+    Value: 1
+  - Key: team
+    Value: 2
+  - Key: classname
+    Value: func_buyzone
+--- !u!65 &3638261813059603036
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 950074372081850819}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 704, y: 256, z: 512}
+  m_Center: {x: -160, y: -64, z: -768}
+--- !u!114 &7314939966807657683
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 950074372081850819}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 909788f044045c947b0817c07c30d780, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPTriggerVolume
+  ClassName: func_buyzone
+  TargetName: 
+  Target: 
+  FireOnce: 0
+--- !u!1 &1004802565700766931
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8813977365308376887}
+  - component: {fileID: 2219402963246332002}
+  - component: {fileID: 240128201897740209}
+  m_Layer: 0
+  m_Name: CT_Spawn_10
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8813977365308376887
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1004802565700766931}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: -0.00000004371139}
+  m_LocalPosition: {x: 128, y: -128, z: -768}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2219402963246332002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1004802565700766931}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 1
+  SourceClassName: info_player_start
+  Order: 10
+  GizmoHeight: 1.8
+--- !u!114 &240128201897740209
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1004802565700766931}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_start
+  TargetName: 
+  Target: 
+  EntityIndex: 11
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: 128 -768 -128
+  - Key: model
+    Value: models/player/gsg9/gsg9.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 270 0
+  - Key: classname
+    Value: info_player_start
+--- !u!1 &1101714205440972726
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9177964651196930406}
+  - component: {fileID: 8368608276937351158}
+  - component: {fileID: 1268825209674058482}
+  m_Layer: 0
+  m_Name: T_Spawn_19
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9177964651196930406
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1101714205440972726}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -256, y: -128, z: -2496}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8368608276937351158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1101714205440972726}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 2
+  SourceClassName: info_player_deathmatch
+  Order: 19
+  GizmoHeight: 1.8
+--- !u!114 &1268825209674058482
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1101714205440972726}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_deathmatch
+  TargetName: 
+  Target: 
+  EntityIndex: 20
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -256 -2496 -128
+  - Key: model
+    Value: models/player/guerilla/guerilla.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 90 0
+  - Key: classname
+    Value: info_player_deathmatch
+--- !u!1 &1270520215457969836
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6045978897640948917}
+  - component: {fileID: 6773560133901692471}
+  - component: {fileID: 2590220551916037945}
+  m_Layer: 0
+  m_Name: T_Spawn_23
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6045978897640948917
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1270520215457969836}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -448, y: -128, z: -2304}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6773560133901692471
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1270520215457969836}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 2
+  SourceClassName: info_player_deathmatch
+  Order: 23
+  GizmoHeight: 1.8
+--- !u!114 &2590220551916037945
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1270520215457969836}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_deathmatch
+  TargetName: 
+  Target: 
+  EntityIndex: 24
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -448 -2304 -128
+  - Key: model
+    Value: models/player/guerilla/guerilla.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 90 0
+  - Key: classname
+    Value: info_player_deathmatch
+--- !u!1 &1432123251100851855
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1526313056603972779}
+  - component: {fileID: 1061986981072706870}
+  m_Layer: 0
+  m_Name: armoury_entity_46
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1526313056603972779
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1432123251100851855}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -160, y: -192, z: -2720}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2277499798688494482}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1061986981072706870
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1432123251100851855}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: armoury_entity
+  TargetName: 
+  Target: 
+  EntityIndex: 46
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -160 -2720 -192
+  - Key: item
+    Value: 8
+  - Key: count
+    Value: 1
+  - Key: angles
+    Value: 0 0 0
+  - Key: classname
+    Value: armoury_entity
+--- !u!1 &1454076652573027110
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4751515718042896310}
+  m_Layer: 0
+  m_Name: Triggers
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4751515718042896310
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1454076652573027110}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6134465572324581002}
+  - {fileID: 1935083283278203426}
+  - {fileID: 7263456475706402693}
+  - {fileID: 1940465481722307454}
+  - {fileID: 3099936149438230239}
+  m_Father: {fileID: 4848588325577160675}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1613622688876726045
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1124138835833643950}
+  - component: {fileID: 551847707032308631}
+  - component: {fileID: 1292256572507721089}
+  - component: {fileID: 5324185224095477272}
+  - component: {fileID: 4736375611382358453}
+  m_Layer: 0
+  m_Name: func_breakable_51
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 86
+  m_IsActive: 1
+--- !u!4 &1124138835833643950
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1613622688876726045}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2833814939405560014}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &551847707032308631
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1613622688876726045}
+  m_Mesh: {fileID: -1814767160183124829, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!23 &1292256572507721089
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1613622688876726045}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 0
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: b240617d2c055a24eb2e1455eed8b7d1, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &5324185224095477272
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1613622688876726045}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 2563225918061915450, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!114 &4736375611382358453
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1613622688876726045}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: func_breakable
+  TargetName: stiklas
+  Target: 
+  EntityIndex: 51
+  BrushModelIndex: 13
+  Keys:
+  - Key: model
+    Value: '*13'
+  - Key: health
+    Value: 1000
+  - Key: targetname
+    Value: stiklas
+  - Key: rendercolor
+    Value: 0 0 0
+  - Key: renderamt
+    Value: 200
+  - Key: classname
+    Value: func_breakable
+--- !u!1 &1732134728781249726
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6549558422282383662}
+  - component: {fileID: 5596318556001247572}
+  - component: {fileID: 278980991777453231}
+  m_Layer: 0
+  m_Name: CT_Spawn_06
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6549558422282383662
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1732134728781249726}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: -0.00000004371139}
+  m_LocalPosition: {x: -448, y: -128, z: -960}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5596318556001247572
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1732134728781249726}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 1
+  SourceClassName: info_player_start
+  Order: 6
+  GizmoHeight: 1.8
+--- !u!114 &278980991777453231
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1732134728781249726}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_start
+  TargetName: 
+  Target: 
+  EntityIndex: 7
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -448 -960 -128
+  - Key: model
+    Value: models/player/gsg9/gsg9.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 270 0
+  - Key: classname
+    Value: info_player_start
+--- !u!1 &2151661052918140446
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1935083283278203426}
+  - component: {fileID: 2475461397784607533}
+  - component: {fileID: 6551918511793037129}
+  - component: {fileID: 3625114522118837956}
+  m_Layer: 0
+  m_Name: func_buyzone_28
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 86
+  m_IsActive: 1
+--- !u!4 &1935083283278203426
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2151661052918140446}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4751515718042896310}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2475461397784607533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2151661052918140446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: func_buyzone
+  TargetName: 
+  Target: 
+  EntityIndex: 28
+  BrushModelIndex: 2
+  Keys:
+  - Key: model
+    Value: '*2'
+  - Key: zhlt_invisible
+    Value: 1
+  - Key: team
+    Value: 1
+  - Key: classname
+    Value: func_buyzone
+--- !u!65 &6551918511793037129
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2151661052918140446}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 704, y: 256, z: 512}
+  m_Center: {x: -160, y: -64, z: -2496}
+--- !u!114 &3625114522118837956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2151661052918140446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 909788f044045c947b0817c07c30d780, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPTriggerVolume
+  ClassName: func_buyzone
+  TargetName: 
+  Target: 
+  FireOnce: 0
+--- !u!1 &2207823506911845626
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8301458226845150397}
+  - component: {fileID: 4099496039070405895}
+  - component: {fileID: 4082946374145320244}
+  - component: {fileID: 5852386591243512852}
+  - component: {fileID: 529596459216554998}
+  m_Layer: 0
+  m_Name: func_wall_39
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 86
+  m_IsActive: 1
+--- !u!4 &8301458226845150397
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2207823506911845626}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2833814939405560014}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &4099496039070405895
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2207823506911845626}
+  m_Mesh: {fileID: -5359862604122750142, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!23 &4082946374145320244
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2207823506911845626}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 0
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 4f402b665460d54428565e302de33181, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &5852386591243512852
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2207823506911845626}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -3359539389751154025, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!114 &529596459216554998
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2207823506911845626}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: func_wall
+  TargetName: 
+  Target: 
+  EntityIndex: 39
+  BrushModelIndex: 11
+  Keys:
+  - Key: model
+    Value: '*11'
+  - Key: rendercolor
+    Value: 0 0 0
+  - Key: renderamt
+    Value: 255
+  - Key: classname
+    Value: func_wall
+--- !u!1 &2432642219812522068
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7727973628375773795}
+  - component: {fileID: 4198898121214070060}
+  - component: {fileID: 2455547604629522946}
+  - component: {fileID: 6775984230481410881}
+  - component: {fileID: 8722768740277238733}
+  m_Layer: 0
+  m_Name: func_breakable_33
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 86
+  m_IsActive: 1
+--- !u!4 &7727973628375773795
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2432642219812522068}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2833814939405560014}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &4198898121214070060
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2432642219812522068}
+  m_Mesh: {fileID: 2512846195629544326, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!23 &2455547604629522946
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2432642219812522068}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 0
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: bbc7d4884ff6a574ea1b7468e14a3a2a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &6775984230481410881
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2432642219812522068}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4091955345652221315, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!114 &8722768740277238733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2432642219812522068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: func_breakable
+  TargetName: stiklas
+  Target: 
+  EntityIndex: 33
+  BrushModelIndex: 5
+  Keys:
+  - Key: model
+    Value: '*5'
+  - Key: targetname
+    Value: stiklas
+  - Key: health
+    Value: 50
+  - Key: rendermode
+    Value: 2
+  - Key: rendercolor
+    Value: 0 0 0
+  - Key: renderamt
+    Value: 100
+  - Key: classname
+    Value: func_breakable
+--- !u!1 &2993507159005434021
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1151705639779117388}
+  - component: {fileID: 1816105772038959016}
+  - component: {fileID: 735063510035313437}
+  - component: {fileID: 1358068850453590000}
+  - component: {fileID: 157419689554777692}
+  m_Layer: 0
+  m_Name: func_breakable_34
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 86
+  m_IsActive: 1
+--- !u!4 &1151705639779117388
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2993507159005434021}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2833814939405560014}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &1816105772038959016
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2993507159005434021}
+  m_Mesh: {fileID: -8468135860249548046, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!23 &735063510035313437
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2993507159005434021}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 0
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: bbc7d4884ff6a574ea1b7468e14a3a2a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &1358068850453590000
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2993507159005434021}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6574817985997623559, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!114 &157419689554777692
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2993507159005434021}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: func_breakable
+  TargetName: stiklas
+  Target: 
+  EntityIndex: 34
+  BrushModelIndex: 6
+  Keys:
+  - Key: model
+    Value: '*6'
+  - Key: targetname
+    Value: stiklas
+  - Key: health
+    Value: 50
+  - Key: rendermode
+    Value: 2
+  - Key: rendercolor
+    Value: 0 0 0
+  - Key: renderamt
+    Value: 100
+  - Key: classname
+    Value: func_breakable
+--- !u!1 &3085483508984601021
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4848588325577160675}
+  - component: {fileID: 892674722645892462}
+  m_Layer: 0
+  m_Name: dm_arena_sw
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4848588325577160675
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3085483508984601021}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 86120865377838877}
+  - {fileID: 274617183295681114}
+  - {fileID: 2369950783827292369}
+  - {fileID: 4751515718042896310}
+  - {fileID: 2277499798688494482}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &892674722645892462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3085483508984601021}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f252d7da4b3c5cf46bc221cd047064f2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPMapRoot
+  MapName: dm_arena_sw
+  SourcePath: C:\PROJE\bhop\My project\Assets\Maps\_extracted\dm_arena_sw_2\dm_arena_sw.bsp
+  ImportScale: 1
+  MapKind: 1
+  SkyName: trainyard
+  FaceCount: 1956
+  TriangleCount: 4613
+  TextureCount: 7
+  MissingTextureCount: 0
+  EntityCount: 53
+  LightCount: 2
+  SpawnPointCount: 24
+  BrushEntityCount: 13
+  LightmapAtlasCount: 1
+  WadFiles:
+  - flycraft.wad
+  - timecounter.wad
+  - dm_trainfactory.wad
+  - grid_cso.wad
+  - zs_memories1.wad
+  - zs_memories2.wad
+  - zs_memories3.wad
+  - timecounter.wad
+  MissingTextures: []
+--- !u!1 &3142172727952853738
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8400465898495899582}
+  - component: {fileID: 5882736945903625553}
+  - component: {fileID: 6376070388078135818}
+  m_Layer: 0
+  m_Name: T_Spawn_16
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8400465898495899582
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3142172727952853738}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -64, y: -128, z: -2496}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5882736945903625553
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3142172727952853738}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 2
+  SourceClassName: info_player_deathmatch
+  Order: 16
+  GizmoHeight: 1.8
+--- !u!114 &6376070388078135818
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3142172727952853738}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_deathmatch
+  TargetName: 
+  Target: 
+  EntityIndex: 17
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -64 -2496 -128
+  - Key: model
+    Value: models/player/guerilla/guerilla.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 90 0
+  - Key: classname
+    Value: info_player_deathmatch
+--- !u!1 &3218768151741720329
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3948027302795538924}
+  - component: {fileID: 7246926020307598565}
+  - component: {fileID: 3961520972960597495}
+  m_Layer: 0
+  m_Name: CT_Spawn_09
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3948027302795538924
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3218768151741720329}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: -0.00000004371139}
+  m_LocalPosition: {x: 128, y: -128, z: -960}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7246926020307598565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3218768151741720329}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 1
+  SourceClassName: info_player_start
+  Order: 9
+  GizmoHeight: 1.8
+--- !u!114 &3961520972960597495
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3218768151741720329}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_start
+  TargetName: 
+  Target: 
+  EntityIndex: 10
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: 128 -960 -128
+  - Key: model
+    Value: models/player/gsg9/gsg9.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 270 0
+  - Key: classname
+    Value: info_player_start
+--- !u!1 &3362033087207077214
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6370748037023287485}
+  - component: {fileID: 7544713674239578577}
+  - component: {fileID: 7413816848165804261}
+  m_Layer: 0
+  m_Name: T_Spawn_13
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6370748037023287485
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3362033087207077214}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 128, y: -128, z: -2496}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7544713674239578577
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3362033087207077214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 2
+  SourceClassName: info_player_deathmatch
+  Order: 13
+  GizmoHeight: 1.8
+--- !u!114 &7413816848165804261
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3362033087207077214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_deathmatch
+  TargetName: 
+  Target: 
+  EntityIndex: 14
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: 128 -2496 -128
+  - Key: model
+    Value: models/player/guerilla/guerilla.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 90 0
+  - Key: classname
+    Value: info_player_deathmatch
+--- !u!1 &3369988125025268057
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1013443024591506277}
+  - component: {fileID: 3657926187292942276}
+  - component: {fileID: 3306788697724575990}
+  m_Layer: 0
+  m_Name: T_Spawn_20
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1013443024591506277
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3369988125025268057}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -256, y: -128, z: -2688}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3657926187292942276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3369988125025268057}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 2
+  SourceClassName: info_player_deathmatch
+  Order: 20
+  GizmoHeight: 1.8
+--- !u!114 &3306788697724575990
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3369988125025268057}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_deathmatch
+  TargetName: 
+  Target: 
+  EntityIndex: 21
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -256 -2688 -128
+  - Key: model
+    Value: models/player/guerilla/guerilla.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 90 0
+  - Key: classname
+    Value: info_player_deathmatch
+--- !u!1 &3488714527225682539
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8217599496907725805}
+  - component: {fileID: 4949219706659846309}
+  m_Layer: 0
+  m_Name: armoury_entity_50
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8217599496907725805
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3488714527225682539}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -160, y: -192, z: -864}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2277499798688494482}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4949219706659846309
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3488714527225682539}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: armoury_entity
+  TargetName: 
+  Target: 
+  EntityIndex: 50
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -160 -864 -192
+  - Key: item
+    Value: 4
+  - Key: count
+    Value: 1
+  - Key: angles
+    Value: 0 0 0
+  - Key: classname
+    Value: armoury_entity
+--- !u!1 &3579162579333995102
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 86120865377838877}
+  m_Layer: 0
+  m_Name: Geometry
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &86120865377838877
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3579162579333995102}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7383788266234793747}
+  - {fileID: 2833814939405560014}
+  m_Father: {fileID: 4848588325577160675}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3739929151783842845
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7263456475706402693}
+  - component: {fileID: 7436143753391651199}
+  - component: {fileID: 7219458418518522274}
+  - component: {fileID: 2185249711112859260}
+  - component: {fileID: 2981529756312783843}
+  m_Layer: 0
+  m_Name: trigger_multiple_29
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 86
+  m_IsActive: 1
+--- !u!4 &7263456475706402693
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3739929151783842845}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4751515718042896310}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7436143753391651199
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3739929151783842845}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: trigger_multiple
+  TargetName: boom
+  Target: booms
+  EntityIndex: 29
+  BrushModelIndex: 3
+  Keys:
+  - Key: model
+    Value: '*3'
+  - Key: zhlt_invisible
+    Value: 1
+  - Key: wait
+    Value: 30
+  - Key: targetname
+    Value: boom
+  - Key: target
+    Value: booms
+  - Key: classname
+    Value: trigger_multiple
+--- !u!65 &7219458418518522274
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3739929151783842845}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 128, y: 96, z: 64}
+  m_Center: {x: -896, y: -144, z: -1632}
+--- !u!114 &2185249711112859260
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3739929151783842845}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 909788f044045c947b0817c07c30d780, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPTriggerVolume
+  ClassName: trigger_multiple
+  TargetName: boom
+  Target: booms
+  FireOnce: 0
+--- !u!114 &2981529756312783843
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3739929151783842845}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c0922c8c67d149488507132225a2830, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPCheckpoint
+  Order: 0
+  TargetName: boom
+--- !u!1 &3740207532023714015
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3086035916354931043}
+  - component: {fileID: 3608145105143193390}
+  - component: {fileID: 1049950526008973584}
+  m_Layer: 0
+  m_Name: CT_Spawn_00
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3086035916354931043
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3740207532023714015}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: -0.00000004371139}
+  m_LocalPosition: {x: -448, y: -128, z: -576}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3608145105143193390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3740207532023714015}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 1
+  SourceClassName: info_player_start
+  Order: 0
+  GizmoHeight: 1.8
+--- !u!114 &1049950526008973584
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3740207532023714015}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_start
+  TargetName: 
+  Target: 
+  EntityIndex: 1
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -448 -576 -128
+  - Key: model
+    Value: models/player/gsg9/gsg9.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 270 0
+  - Key: classname
+    Value: info_player_start
+--- !u!1 &3768137810901719244
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1329117762450787811}
+  - component: {fileID: 8342859657873664420}
+  m_Layer: 0
+  m_Name: armoury_entity_45
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1329117762450787811
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3768137810901719244}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: 32, y: -192, z: -2592}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2277499798688494482}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8342859657873664420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3768137810901719244}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: armoury_entity
+  TargetName: 
+  Target: 
+  EntityIndex: 45
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: 32 -2592 -192
+  - Key: item
+    Value: 7
+  - Key: count
+    Value: 1
+  - Key: angles
+    Value: 0 0 0
+  - Key: classname
+    Value: armoury_entity
+--- !u!1 &4010433889105854177
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1221501734324776571}
+  - component: {fileID: 1026398425410201726}
+  - component: {fileID: 381905793082407919}
+  m_Layer: 0
+  m_Name: CT_Spawn_11
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1221501734324776571
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4010433889105854177}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: -0.00000004371139}
+  m_LocalPosition: {x: 128, y: -128, z: -576}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1026398425410201726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4010433889105854177}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 1
+  SourceClassName: info_player_start
+  Order: 11
+  GizmoHeight: 1.8
+--- !u!114 &381905793082407919
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4010433889105854177}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_start
+  TargetName: 
+  Target: 
+  EntityIndex: 12
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: 128 -576 -128
+  - Key: model
+    Value: models/player/gsg9/gsg9.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 270 0
+  - Key: classname
+    Value: info_player_start
+--- !u!1 &4098123141425617479
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2162121427688577840}
+  - component: {fileID: 7571973851071694878}
+  m_Layer: 0
+  m_Name: armoury_entity_48
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2162121427688577840
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4098123141425617479}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: 32, y: -192, z: -672}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2277499798688494482}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7571973851071694878
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4098123141425617479}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: armoury_entity
+  TargetName: 
+  Target: 
+  EntityIndex: 48
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: 32 -672 -192
+  - Key: count
+    Value: 1
+  - Key: angles
+    Value: 0 0 0
+  - Key: classname
+    Value: armoury_entity
+--- !u!1 &4273705341801096547
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7860781171815558762}
+  - component: {fileID: 1921296494339242928}
+  m_Layer: 0
+  m_Name: armoury_entity_47
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7860781171815558762
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4273705341801096547}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -160, y: -192, z: -544}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2277499798688494482}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1921296494339242928
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4273705341801096547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: armoury_entity
+  TargetName: 
+  Target: 
+  EntityIndex: 47
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -160 -544 -192
+  - Key: item
+    Value: 8
+  - Key: count
+    Value: 1
+  - Key: angles
+    Value: 0 0 0
+  - Key: classname
+    Value: armoury_entity
+--- !u!1 &4383991524915148726
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4536515346342508002}
+  - component: {fileID: 865177628389454345}
+  - component: {fileID: 1021281157851009167}
+  m_Layer: 0
+  m_Name: T_Spawn_17
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4536515346342508002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4383991524915148726}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -64, y: -128, z: -2304}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &865177628389454345
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4383991524915148726}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 2
+  SourceClassName: info_player_deathmatch
+  Order: 17
+  GizmoHeight: 1.8
+--- !u!114 &1021281157851009167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4383991524915148726}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_deathmatch
+  TargetName: 
+  Target: 
+  EntityIndex: 18
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -64 -2304 -128
+  - Key: model
+    Value: models/player/guerilla/guerilla.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 90 0
+  - Key: classname
+    Value: info_player_deathmatch
+--- !u!1 &4385478346951950315
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2369950783827292369}
+  m_Layer: 0
+  m_Name: SpawnPoints
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2369950783827292369
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4385478346951950315}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3086035916354931043}
+  - {fileID: 4188371503453043900}
+  - {fileID: 6539979083486175391}
+  - {fileID: 7473199271851626713}
+  - {fileID: 8629253954694650447}
+  - {fileID: 7069180289236365169}
+  - {fileID: 6549558422282383662}
+  - {fileID: 8583483979803960627}
+  - {fileID: 7165686785637015067}
+  - {fileID: 3948027302795538924}
+  - {fileID: 8813977365308376887}
+  - {fileID: 1221501734324776571}
+  - {fileID: 5421788176648887637}
+  - {fileID: 6370748037023287485}
+  - {fileID: 6587921710718466524}
+  - {fileID: 94278317179138085}
+  - {fileID: 8400465898495899582}
+  - {fileID: 4536515346342508002}
+  - {fileID: 790875923434499726}
+  - {fileID: 9177964651196930406}
+  - {fileID: 1013443024591506277}
+  - {fileID: 7410243034021860667}
+  - {fileID: 3207737235689383232}
+  - {fileID: 6045978897640948917}
+  m_Father: {fileID: 4848588325577160675}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4512262347549316307
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1940465481722307454}
+  - component: {fileID: 5806509378725601737}
+  - component: {fileID: 8226149439646209724}
+  - component: {fileID: 2696118689866306404}
+  - component: {fileID: 6263761677847586712}
+  m_Layer: 0
+  m_Name: trigger_multiple_31
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 86
+  m_IsActive: 1
+--- !u!4 &1940465481722307454
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4512262347549316307}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4751515718042896310}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5806509378725601737
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4512262347549316307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: trigger_multiple
+  TargetName: boom2
+  Target: booms2
+  EntityIndex: 31
+  BrushModelIndex: 4
+  Keys:
+  - Key: model
+    Value: '*4'
+  - Key: zhlt_invisible
+    Value: 1
+  - Key: wait
+    Value: 10
+  - Key: targetname
+    Value: boom2
+  - Key: target
+    Value: booms2
+  - Key: classname
+    Value: trigger_multiple
+--- !u!65 &8226149439646209724
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4512262347549316307}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 128, y: 96, z: 64}
+  m_Center: {x: 576, y: -144, z: -1664}
+--- !u!114 &2696118689866306404
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4512262347549316307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 909788f044045c947b0817c07c30d780, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPTriggerVolume
+  ClassName: trigger_multiple
+  TargetName: boom2
+  Target: booms2
+  FireOnce: 0
+--- !u!114 &6263761677847586712
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4512262347549316307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c0922c8c67d149488507132225a2830, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPCheckpoint
+  Order: 1
+  TargetName: boom2
+--- !u!1 &4636142108662130183
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2833814939405560014}
+  m_Layer: 0
+  m_Name: BrushEntities
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2833814939405560014
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4636142108662130183}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7727973628375773795}
+  - {fileID: 1151705639779117388}
+  - {fileID: 7102456855801276057}
+  - {fileID: 2614447208029012309}
+  - {fileID: 6325995179970689645}
+  - {fileID: 2141717636094406020}
+  - {fileID: 8301458226845150397}
+  - {fileID: 1124138835833643950}
+  m_Father: {fileID: 86120865377838877}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4887437422417025467
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2141717636094406020}
+  - component: {fileID: 7117394185933819503}
+  - component: {fileID: 2999589252312715957}
+  - component: {fileID: 160973472944612827}
+  - component: {fileID: 9072454850073139437}
+  m_Layer: 0
+  m_Name: func_breakable_38
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 86
+  m_IsActive: 1
+--- !u!4 &2141717636094406020
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4887437422417025467}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2833814939405560014}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &7117394185933819503
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4887437422417025467}
+  m_Mesh: {fileID: 3012618373352102853, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!23 &2999589252312715957
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4887437422417025467}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 0
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 4f402b665460d54428565e302de33181, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &160973472944612827
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4887437422417025467}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 22166265143879237, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!114 &9072454850073139437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4887437422417025467}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: func_breakable
+  TargetName: stiklas
+  Target: 
+  EntityIndex: 38
+  BrushModelIndex: 10
+  Keys:
+  - Key: model
+    Value: '*10'
+  - Key: targetname
+    Value: stiklas
+  - Key: health
+    Value: 1
+  - Key: rendermode
+    Value: 5
+  - Key: rendercolor
+    Value: 0 0 0
+  - Key: renderamt
+    Value: 190
+  - Key: classname
+    Value: func_breakable
+--- !u!1 &5028354326757209372
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7410243034021860667}
+  - component: {fileID: 4146843138627836005}
+  - component: {fileID: 5505874600265517372}
+  m_Layer: 0
+  m_Name: T_Spawn_21
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7410243034021860667
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5028354326757209372}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -448, y: -128, z: -2688}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4146843138627836005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5028354326757209372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 2
+  SourceClassName: info_player_deathmatch
+  Order: 21
+  GizmoHeight: 1.8
+--- !u!114 &5505874600265517372
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5028354326757209372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_deathmatch
+  TargetName: 
+  Target: 
+  EntityIndex: 22
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -448 -2688 -128
+  - Key: model
+    Value: models/player/guerilla/guerilla.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 90 0
+  - Key: classname
+    Value: info_player_deathmatch
+--- !u!1 &5088888203547855015
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1441950568227580638}
+  - component: {fileID: 6243478771836731614}
+  - component: {fileID: 1492404099095722892}
+  m_Layer: 0
+  m_Name: light_environment_25
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1441950568227580638
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5088888203547855015}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.21949822, y: -0.75679785, z: 0.5299156, w: 0.31347594}
+  m_LocalPosition: {x: -192, y: 128, z: -1280}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 274617183295681114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!108 &6243478771836731614
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5088888203547855015}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 1
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 0.5882353
+  m_Range: 0
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!114 &1492404099095722892
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5088888203547855015}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: light_environment
+  TargetName: 
+  Target: 
+  EntityIndex: 25
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -192 -1280 128
+  - Key: _diffuse_light
+    Value: 255 255 128 200
+  - Key: pitch
+    Value: -70
+  - Key: angles
+    Value: 0 225 0
+  - Key: _fade
+    Value: 1.0
+  - Key: _light
+    Value: 255 255 255 100
+  - Key: classname
+    Value: light_environment
+--- !u!1 &5099746774747765226
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3788334582696402844}
+  - component: {fileID: 3052182563877788918}
+  m_Layer: 0
+  m_Name: armoury_entity_52
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3788334582696402844
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5099746774747765226}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -159, y: -48, z: -1632}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2277499798688494482}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3052182563877788918
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5099746774747765226}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: armoury_entity
+  TargetName: 
+  Target: 
+  EntityIndex: 52
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -159 -1632 -48
+  - Key: item
+    Value: 10
+  - Key: count
+    Value: 1
+  - Key: angles
+    Value: 0 0 0
+  - Key: classname
+    Value: armoury_entity
+--- !u!1 &5113941741014006789
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2277499798688494482}
+  m_Layer: 0
+  m_Name: Entities
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2277499798688494482
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5113941741014006789}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1399511078964706165}
+  - {fileID: 8278774960323680826}
+  - {fileID: 6575130590426486020}
+  - {fileID: 3416349874970520220}
+  - {fileID: 2856243493328608753}
+  - {fileID: 2077238846788861014}
+  - {fileID: 1329117762450787811}
+  - {fileID: 1526313056603972779}
+  - {fileID: 7860781171815558762}
+  - {fileID: 2162121427688577840}
+  - {fileID: 2123799345094100937}
+  - {fileID: 8217599496907725805}
+  - {fileID: 3788334582696402844}
+  m_Father: {fileID: 4848588325577160675}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5157990030330129183
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 94278317179138085}
+  - component: {fileID: 2660083788787518989}
+  - component: {fileID: 4738247208550373502}
+  m_Layer: 0
+  m_Name: T_Spawn_15
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &94278317179138085
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5157990030330129183}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -64, y: -128, z: -2688}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2660083788787518989
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5157990030330129183}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 2
+  SourceClassName: info_player_deathmatch
+  Order: 15
+  GizmoHeight: 1.8
+--- !u!114 &4738247208550373502
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5157990030330129183}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_deathmatch
+  TargetName: 
+  Target: 
+  EntityIndex: 16
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -64 -2688 -128
+  - Key: model
+    Value: models/player/guerilla/guerilla.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 90 0
+  - Key: classname
+    Value: info_player_deathmatch
+--- !u!1 &5210849040588895152
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2614447208029012309}
+  - component: {fileID: 8301767403577917789}
+  - component: {fileID: 7894236800683285510}
+  - component: {fileID: 2920656661117618855}
+  - component: {fileID: 5652250748591180543}
+  m_Layer: 0
+  m_Name: func_breakable_36
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 86
+  m_IsActive: 1
+--- !u!4 &2614447208029012309
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5210849040588895152}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2833814939405560014}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &8301767403577917789
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5210849040588895152}
+  m_Mesh: {fileID: 5462620460010815589, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!23 &7894236800683285510
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5210849040588895152}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 0
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 4f402b665460d54428565e302de33181, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &2920656661117618855
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5210849040588895152}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 7184324823207074299, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!114 &5652250748591180543
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5210849040588895152}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: func_breakable
+  TargetName: stiklas
+  Target: 
+  EntityIndex: 36
+  BrushModelIndex: 8
+  Keys:
+  - Key: model
+    Value: '*8'
+  - Key: targetname
+    Value: stiklas
+  - Key: health
+    Value: 1
+  - Key: rendermode
+    Value: 5
+  - Key: rendercolor
+    Value: 0 0 0
+  - Key: renderamt
+    Value: 190
+  - Key: classname
+    Value: func_breakable
+--- !u!1 &5365441288155840247
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7069180289236365169}
+  - component: {fileID: 4373983395639741022}
+  - component: {fileID: 7101768069572148393}
+  m_Layer: 0
+  m_Name: CT_Spawn_05
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7069180289236365169
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5365441288155840247}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: -0.00000004371139}
+  m_LocalPosition: {x: -448, y: -128, z: -768}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4373983395639741022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5365441288155840247}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 1
+  SourceClassName: info_player_start
+  Order: 5
+  GizmoHeight: 1.8
+--- !u!114 &7101768069572148393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5365441288155840247}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_start
+  TargetName: 
+  Target: 
+  EntityIndex: 6
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -448 -768 -128
+  - Key: model
+    Value: models/player/gsg9/gsg9.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 270 0
+  - Key: classname
+    Value: info_player_start
+--- !u!1 &5391013603839030582
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7165686785637015067}
+  - component: {fileID: 5356765837670265948}
+  - component: {fileID: 956516764177352536}
+  m_Layer: 0
+  m_Name: CT_Spawn_08
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7165686785637015067
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5391013603839030582}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: -0.00000004371139}
+  m_LocalPosition: {x: -64, y: -128, z: -960}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5356765837670265948
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5391013603839030582}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 1
+  SourceClassName: info_player_start
+  Order: 8
+  GizmoHeight: 1.8
+--- !u!114 &956516764177352536
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5391013603839030582}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_start
+  TargetName: 
+  Target: 
+  EntityIndex: 9
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -64 -960 -128
+  - Key: model
+    Value: models/player/gsg9/gsg9.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 270 0
+  - Key: classname
+    Value: info_player_start
+--- !u!1 &5990835713295838694
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3207737235689383232}
+  - component: {fileID: 912195905981959929}
+  - component: {fileID: 6951080950766317344}
+  m_Layer: 0
+  m_Name: T_Spawn_22
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3207737235689383232
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5990835713295838694}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -448, y: -128, z: -2496}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &912195905981959929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5990835713295838694}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 2
+  SourceClassName: info_player_deathmatch
+  Order: 22
+  GizmoHeight: 1.8
+--- !u!114 &6951080950766317344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5990835713295838694}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_deathmatch
+  TargetName: 
+  Target: 
+  EntityIndex: 23
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -448 -2496 -128
+  - Key: model
+    Value: models/player/guerilla/guerilla.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 90 0
+  - Key: classname
+    Value: info_player_deathmatch
+--- !u!1 &6060021322577359453
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3099936149438230239}
+  - component: {fileID: 7891308128621518809}
+  - component: {fileID: 6437915471138279776}
+  - component: {fileID: 2176723608714972958}
+  m_Layer: 0
+  m_Name: func_bomb_target_41
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 86
+  m_IsActive: 1
+--- !u!4 &3099936149438230239
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6060021322577359453}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4751515718042896310}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7891308128621518809
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6060021322577359453}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: func_bomb_target
+  TargetName: 
+  Target: stiklas
+  EntityIndex: 41
+  BrushModelIndex: 12
+  Keys:
+  - Key: model
+    Value: '*12'
+  - Key: zhlt_invisible
+    Value: 1
+  - Key: target
+    Value: stiklas
+  - Key: classname
+    Value: func_bomb_target
+--- !u!65 &6437915471138279776
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6060021322577359453}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 192, y: 64, z: 192}
+  m_Center: {x: -160, y: 0, z: -1632}
+--- !u!114 &2176723608714972958
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6060021322577359453}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 909788f044045c947b0817c07c30d780, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPTriggerVolume
+  ClassName: func_bomb_target
+  TargetName: 
+  Target: stiklas
+  FireOnce: 0
+--- !u!1 &6111932516996171348
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 790875923434499726}
+  - component: {fileID: 1631355427834485880}
+  - component: {fileID: 1030293178987189737}
+  m_Layer: 0
+  m_Name: T_Spawn_18
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &790875923434499726
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6111932516996171348}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -256, y: -128, z: -2304}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1631355427834485880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6111932516996171348}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 2
+  SourceClassName: info_player_deathmatch
+  Order: 18
+  GizmoHeight: 1.8
+--- !u!114 &1030293178987189737
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6111932516996171348}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_deathmatch
+  TargetName: 
+  Target: 
+  EntityIndex: 19
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -256 -2304 -128
+  - Key: model
+    Value: models/player/guerilla/guerilla.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 90 0
+  - Key: classname
+    Value: info_player_deathmatch
+--- !u!1 &6122285193596550334
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7473199271851626713}
+  - component: {fileID: 9166113659339002331}
+  - component: {fileID: 5564336448089933218}
+  m_Layer: 0
+  m_Name: CT_Spawn_03
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7473199271851626713
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6122285193596550334}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: -0.00000004371139}
+  m_LocalPosition: {x: -64, y: -128, z: -768}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9166113659339002331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6122285193596550334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 1
+  SourceClassName: info_player_start
+  Order: 3
+  GizmoHeight: 1.8
+--- !u!114 &5564336448089933218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6122285193596550334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_start
+  TargetName: 
+  Target: 
+  EntityIndex: 4
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -64 -768 -128
+  - Key: model
+    Value: models/player/gsg9/gsg9.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 270 0
+  - Key: classname
+    Value: info_player_start
+--- !u!1 &6386764802047761268
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6539979083486175391}
+  - component: {fileID: 3963282249991149658}
+  - component: {fileID: 8123029003805340679}
+  m_Layer: 0
+  m_Name: CT_Spawn_02
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6539979083486175391
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6386764802047761268}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: -0.00000004371139}
+  m_LocalPosition: {x: -64, y: -128, z: -576}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3963282249991149658
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6386764802047761268}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 1
+  SourceClassName: info_player_start
+  Order: 2
+  GizmoHeight: 1.8
+--- !u!114 &8123029003805340679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6386764802047761268}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_start
+  TargetName: 
+  Target: 
+  EntityIndex: 3
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -64 -576 -128
+  - Key: model
+    Value: models/player/gsg9/gsg9.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 270 0
+  - Key: classname
+    Value: info_player_start
+--- !u!1 &6630881898257477968
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2077238846788861014}
+  - component: {fileID: 5257722295496439853}
+  m_Layer: 0
+  m_Name: armoury_entity_44
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2077238846788861014
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6630881898257477968}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -160, y: -192, z: -2400}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2277499798688494482}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5257722295496439853
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6630881898257477968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: armoury_entity
+  TargetName: 
+  Target: 
+  EntityIndex: 44
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -160 -2400 -192
+  - Key: item
+    Value: 6
+  - Key: count
+    Value: 1
+  - Key: angles
+    Value: 0 0 0
+  - Key: classname
+    Value: armoury_entity
+--- !u!1 &7020013856404430020
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4188371503453043900}
+  - component: {fileID: 218709187204929025}
+  - component: {fileID: 7980902609797421019}
+  m_Layer: 0
+  m_Name: CT_Spawn_01
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4188371503453043900
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7020013856404430020}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: -0.00000004371139}
+  m_LocalPosition: {x: -256, y: -128, z: -576}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &218709187204929025
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7020013856404430020}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 1
+  SourceClassName: info_player_start
+  Order: 1
+  GizmoHeight: 1.8
+--- !u!114 &7980902609797421019
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7020013856404430020}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_start
+  TargetName: 
+  Target: 
+  EntityIndex: 2
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -256 -576 -128
+  - Key: model
+    Value: models/player/gsg9/gsg9.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 270 0
+  - Key: classname
+    Value: info_player_start
+--- !u!1 &7164073364577560911
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5421788176648887637}
+  - component: {fileID: 5832262421891555653}
+  - component: {fileID: 2219439618763527531}
+  m_Layer: 0
+  m_Name: T_Spawn_12
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5421788176648887637
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7164073364577560911}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 128, y: -128, z: -2304}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5832262421891555653
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7164073364577560911}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 2
+  SourceClassName: info_player_deathmatch
+  Order: 12
+  GizmoHeight: 1.8
+--- !u!114 &2219439618763527531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7164073364577560911}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_deathmatch
+  TargetName: 
+  Target: 
+  EntityIndex: 13
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: 128 -2304 -128
+  - Key: model
+    Value: models/player/guerilla/guerilla.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 90 0
+  - Key: classname
+    Value: info_player_deathmatch
+--- !u!1 &7195631651853199702
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3416349874970520220}
+  - component: {fileID: 6190336666674832212}
+  m_Layer: 0
+  m_Name: info_map_parameters_42
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3416349874970520220
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7195631651853199702}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -120, y: 136, z: -1464}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2277499798688494482}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6190336666674832212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7195631651853199702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_map_parameters
+  TargetName: 
+  Target: 
+  EntityIndex: 42
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -120 -1464 136
+  - Key: bombradius
+    Value: 300
+  - Key: classname
+    Value: info_map_parameters
+--- !u!1 &7508822659568031006
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7383788266234793747}
+  - component: {fileID: 7851232782115625531}
+  - component: {fileID: 529393019013888010}
+  - component: {fileID: 1846665884518452059}
+  m_Layer: 0
+  m_Name: World
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 86
+  m_IsActive: 1
+--- !u!4 &7383788266234793747
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7508822659568031006}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 86120865377838877}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &7851232782115625531
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7508822659568031006}
+  m_Mesh: {fileID: 4300000, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!23 &529393019013888010
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7508822659568031006}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 0
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a3302fcfa4f1f2f4d89d0c6507bbc6bd, type: 2}
+  - {fileID: 2100000, guid: bbc7d4884ff6a574ea1b7468e14a3a2a, type: 2}
+  - {fileID: 2100000, guid: b240617d2c055a24eb2e1455eed8b7d1, type: 2}
+  - {fileID: 2100000, guid: 4f402b665460d54428565e302de33181, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &1846665884518452059
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7508822659568031006}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5454708784223525232, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!1 &7788786909246777348
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2123799345094100937}
+  - component: {fileID: 6082146246645403784}
+  m_Layer: 0
+  m_Name: armoury_entity_49
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2123799345094100937
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7788786909246777348}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -352, y: -192, z: -672}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2277499798688494482}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6082146246645403784
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7788786909246777348}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: armoury_entity
+  TargetName: 
+  Target: 
+  EntityIndex: 49
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -352 -672 -192
+  - Key: item
+    Value: 5
+  - Key: count
+    Value: 1
+  - Key: angles
+    Value: 0 0 0
+  - Key: classname
+    Value: armoury_entity
+--- !u!1 &7797679150829807951
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2856243493328608753}
+  - component: {fileID: 2336305283271788629}
+  m_Layer: 0
+  m_Name: armoury_entity_43
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2856243493328608753
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7797679150829807951}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -352, y: -192, z: -2592}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2277499798688494482}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2336305283271788629
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7797679150829807951}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: armoury_entity
+  TargetName: 
+  Target: 
+  EntityIndex: 43
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -352 -2592 -192
+  - Key: count
+    Value: 1
+  - Key: angles
+    Value: 0 0 0
+  - Key: classname
+    Value: armoury_entity
+--- !u!1 &7843461184128010538
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8629253954694650447}
+  - component: {fileID: 2765010473504083224}
+  - component: {fileID: 4388941120678503554}
+  m_Layer: 0
+  m_Name: CT_Spawn_04
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8629253954694650447
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7843461184128010538}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: -0.00000004371139}
+  m_LocalPosition: {x: -256, y: -128, z: -768}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2765010473504083224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7843461184128010538}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 1
+  SourceClassName: info_player_start
+  Order: 4
+  GizmoHeight: 1.8
+--- !u!114 &4388941120678503554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7843461184128010538}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_start
+  TargetName: 
+  Target: 
+  EntityIndex: 5
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -256 -768 -128
+  - Key: model
+    Value: models/player/gsg9/gsg9.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 270 0
+  - Key: classname
+    Value: info_player_start
+--- !u!1 &8088268215255653454
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7102456855801276057}
+  - component: {fileID: 5210387831397594699}
+  - component: {fileID: 2160083309475656475}
+  - component: {fileID: 8815110648961870721}
+  - component: {fileID: 853057771964240588}
+  m_Layer: 0
+  m_Name: func_breakable_35
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 86
+  m_IsActive: 1
+--- !u!4 &7102456855801276057
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8088268215255653454}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2833814939405560014}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &5210387831397594699
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8088268215255653454}
+  m_Mesh: {fileID: 4978767279250861323, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!23 &2160083309475656475
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8088268215255653454}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 0
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 4f402b665460d54428565e302de33181, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &8815110648961870721
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8088268215255653454}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6204718336632394508, guid: 84510f3f1c7bc1e4a9b987af92a7244b, type: 2}
+--- !u!114 &853057771964240588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8088268215255653454}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: func_breakable
+  TargetName: stiklas
+  Target: 
+  EntityIndex: 35
+  BrushModelIndex: 7
+  Keys:
+  - Key: model
+    Value: '*7'
+  - Key: targetname
+    Value: stiklas
+  - Key: health
+    Value: 1
+  - Key: rendermode
+    Value: 5
+  - Key: rendercolor
+    Value: 0 0 0
+  - Key: renderamt
+    Value: 190
+  - Key: classname
+    Value: func_breakable
+--- !u!1 &8786319719505943118
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6587921710718466524}
+  - component: {fileID: 4332594329038467446}
+  - component: {fileID: 7969954121374996701}
+  m_Layer: 0
+  m_Name: T_Spawn_14
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6587921710718466524
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8786319719505943118}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 128, y: -128, z: -2688}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4332594329038467446
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8786319719505943118}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 2
+  SourceClassName: info_player_deathmatch
+  Order: 14
+  GizmoHeight: 1.8
+--- !u!114 &7969954121374996701
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8786319719505943118}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_deathmatch
+  TargetName: 
+  Target: 
+  EntityIndex: 15
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: 128 -2688 -128
+  - Key: model
+    Value: models/player/guerilla/guerilla.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 90 0
+  - Key: classname
+    Value: info_player_deathmatch
+--- !u!1 &8897055684820404318
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6575130590426486020}
+  - component: {fileID: 4963692438116349635}
+  m_Layer: 0
+  m_Name: ambient_generic_32
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6575130590426486020
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8897055684820404318}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 288, y: 96, z: -1632}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2277499798688494482}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4963692438116349635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8897055684820404318}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: ambient_generic
+  TargetName: booms2
+  Target: 
+  EntityIndex: 32
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: 288 -1632 96
+  - Key: pitchstart
+    Value: 100
+  - Key: pitch
+    Value: 100
+  - Key: volstart
+    Value: 10
+  - Key: health
+    Value: 10
+  - Key: message
+    Value: de_torn/torn_AK-47.wav
+  - Key: targetname
+    Value: booms2
+  - Key: spawnflags
+    Value: 1
+  - Key: classname
+    Value: ambient_generic
+--- !u!1 &8972924535603409461
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 274617183295681114}
+  m_Layer: 0
+  m_Name: Lights
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &274617183295681114
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8972924535603409461}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1441950568227580638}
+  - {fileID: 2261367884596266471}
+  m_Father: {fileID: 4848588325577160675}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8988327261013180871
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8583483979803960627}
+  - component: {fileID: 6088721583980836852}
+  - component: {fileID: 8015031140704353714}
+  m_Layer: 0
+  m_Name: CT_Spawn_07
+  m_TagString: SpawnPoint
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8583483979803960627
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8988327261013180871}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: -0.00000004371139}
+  m_LocalPosition: {x: -256, y: -128, z: -960}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2369950783827292369}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6088721583980836852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8988327261013180871}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72c2a4fde12b08a4fbdf8f563ead575f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPSpawnPoint
+  Team: 1
+  SourceClassName: info_player_start
+  Order: 7
+  GizmoHeight: 1.8
+--- !u!114 &8015031140704353714
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8988327261013180871}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: info_player_start
+  TargetName: 
+  Target: 
+  EntityIndex: 8
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -256 -960 -128
+  - Key: model
+    Value: models/player/gsg9/gsg9.mdl
+  - Key: sequence
+    Value: 1
+  - Key: angles
+    Value: 0 270 0
+  - Key: classname
+    Value: info_player_start
+--- !u!1 &9158670993767174075
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8278774960323680826}
+  - component: {fileID: 278118138344706670}
+  m_Layer: 0
+  m_Name: ambient_generic_30
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8278774960323680826
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9158670993767174075}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -608, y: 96, z: -1632}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2277499798688494482}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &278118138344706670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9158670993767174075}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e86dde23543d5214dba5a2591110bc77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CS16Importer.BSPEntityInfo
+  ClassName: ambient_generic
+  TargetName: booms
+  Target: 
+  EntityIndex: 30
+  BrushModelIndex: -1
+  Keys:
+  - Key: origin
+    Value: -608 -1632 96
+  - Key: pitchstart
+    Value: 100
+  - Key: pitch
+    Value: 100
+  - Key: volstart
+    Value: 10
+  - Key: health
+    Value: 10
+  - Key: message
+    Value: de_torn/torn_Bomb1.wav
+  - Key: targetname
+    Value: booms
+  - Key: spawnflags
+    Value: 1
+  - Key: classname
+    Value: ambient_generic

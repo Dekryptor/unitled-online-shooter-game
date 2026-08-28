@@ -1,0 +1,369 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3306164044993980630
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2077774344488617542, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      propertyPath: Weapon
+      value: 
+      objectReference: {fileID: 4663888632537450980}
+    - target: {fileID: 6156246722226546927, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6156246722226546927, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6156246722226546927, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6156246722226546927, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6156246722226546927, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6156246722226546927, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6156246722226546927, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6156246722226546927, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6156246722226546927, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6156246722226546927, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7206666006599292301, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      propertyPath: m_Name
+      value: NetworkPlayer
+      objectReference: {fileID: 0}
+    - target: {fileID: 7520268025875370930, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      propertyPath: sharedProfile
+      value: 
+      objectReference: {fileID: 11400000, guid: 0344f57134b829f4ca947ebe5daa4447, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7206666006599292301, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6540959567927915110}
+    - targetCorrespondingSourceObject: {fileID: 7206666006599292301, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2002742799199908074}
+    - targetCorrespondingSourceObject: {fileID: 7206666006599292301, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2741610251046390836}
+    - targetCorrespondingSourceObject: {fileID: 7206666006599292301, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8121210641341398357}
+    - targetCorrespondingSourceObject: {fileID: 7206666006599292301, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7919105622051313970}
+    - targetCorrespondingSourceObject: {fileID: 7206666006599292301, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4663888632537450980}
+  m_SourcePrefab: {fileID: 100100000, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+--- !u!114 &129178264026559551 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3182695134681226473, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+  m_PrefabInstance: {fileID: 3306164044993980630}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5324066347128405339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54f92d7a34d543741a1fe5b53b4e02fd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Player.PlayerCheckpoints
+--- !u!114 &653489097500296894 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2661753212353146472, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+  m_PrefabInstance: {fileID: 3306164044993980630}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5324066347128405339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 465a340e46ea05f4d8e4313232ffd342, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Movement.MovementPresetSwitcher
+--- !u!114 &2069908400550461599 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3555609599654537289, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+  m_PrefabInstance: {fileID: 3306164044993980630}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e35221037cd8be345a9c976ed25a0772, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Weapons.ThirdPersonWeapons
+--- !u!1 &2712183217422054714 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 595116074408566252, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+  m_PrefabInstance: {fileID: 3306164044993980630}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3009253136841519606 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 298039559007230240, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+  m_PrefabInstance: {fileID: 3306164044993980630}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af2b7feaf33460d4fa2db150325c06fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Weapons.WeaponView
+--- !u!114 &3526567253861729519 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2094517514405735481, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+  m_PrefabInstance: {fileID: 3306164044993980630}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5324066347128405339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e64030213e55fd4fa0b9e36b336b9d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Movement.SourcePlayerMovement
+--- !u!114 &3545571435212893840 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2077774344488617542, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+  m_PrefabInstance: {fileID: 3306164044993980630}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5324066347128405339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afda96c16162b1345bd8b99b5a6845df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Player.PlayerController
+--- !u!20 &4107623149519326964 stripped
+Camera:
+  m_CorrespondingSourceObject: {fileID: 1504465966490035746, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+  m_PrefabInstance: {fileID: 3306164044993980630}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &5324066347128405339 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7206666006599292301, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+  m_PrefabInstance: {fileID: 3306164044993980630}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6540959567927915110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5324066347128405339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b91ecbcc199f4492b9a91e820070131, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mirror::Mirror.NetworkIdentity
+  sceneId: 0
+  _assetId: 3852541878
+  serverOnly: 0
+  visibility: 0
+  hasSpawned: 0
+--- !u!114 &2002742799199908074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5324066347128405339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f056f17e85399b142b34ae48b93af09c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Net.MirrorTransformSync
+  Transform: {fileID: 8121210641341398357}
+  Identity: {fileID: 6540959567927915110}
+  SendRate: 60
+  Interpolate: 1
+  BroadcastTeleports: 1
+  EchoGuardSeconds: 0.3
+--- !u!114 &2741610251046390836
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5324066347128405339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c31e55815c81fb64291c93ba25752eb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Net.NetworkPlayer
+  syncMethod: 0
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  Controller: {fileID: 3545571435212893840}
+  InputReader: {fileID: 7491275732515819536}
+  Movement: {fileID: 3526567253861729519}
+  Checkpoints: {fileID: 129178264026559551}
+  Guard: {fileID: 8454275177621124716}
+  PresetSwitcher: {fileID: 653489097500296894}
+  StateSync: {fileID: 2002742799199908074}
+  Appearance: {fileID: 0}
+  CameraRoot: {fileID: 5410813424367705884}
+  Visual: {fileID: 2712183217422054714}
+  ThirdPersonWeapons: {fileID: 2069908400550461599}
+  HideOwnVisual: 1
+  SpawnFeet: {x: 0, y: 0, z: 0}
+  SpawnYaw: 0
+  PlayerSlot: -1
+  Team: 0
+  ColorIndex: -1
+  DisplayName: 
+  Ducking: 0
+  Aim: {x: 0, y: 0}
+  AimSendInterval: 0.05
+  AimSendThreshold: 1.5
+--- !u!114 &8121210641341398357
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5324066347128405339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1be592d7ea176bf47a8d29b077b3430b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Net.BhopNetworkTransform
+  syncMethod: 0
+  syncDirection: 1
+  syncMode: 0
+  syncInterval: 0.016666668
+  target: {fileID: 8687086787886121017}
+  updateMethod: 0
+  syncPosition: 1
+  syncRotation: 0
+  syncScale: 0
+  onlySyncOnChange: 0
+  compressRotation: 1
+  interpolatePosition: 1
+  interpolateRotation: 1
+  interpolateScale: 1
+  coordinateSpace: 0
+  timelineOffset: 1
+  showGizmos: 0
+  showOverlay: 0
+  overlayColor: {r: 0, g: 0, b: 0, a: 0.5}
+  bufferResetMultiplier: 3
+  positionSensitivity: 0.01
+  rotationSensitivity: 0.01
+  scaleSensitivity: 0.01
+--- !u!114 &7919105622051313970
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5324066347128405339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ad0a06e20f58fa40b4eea46b59dfb6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Weapons.PlayerHealth
+  syncMethod: 0
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  MaxHealth: 100
+  SpawnProtectionSeconds: 5
+  RespawnDelay: 2
+  RegenDelaySeconds: 5
+  RegenPerSecond: 10
+  Health: 100
+  Dead: 0
+  Protected: 0
+  Kills: 0
+  Deaths: 0
+--- !u!114 &4663888632537450980
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5324066347128405339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e058d863b8dc2d42804c46a54d786e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Weapons.DualRevolver
+  syncMethod: 0
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  Config: {fileID: 11400000, guid: 31cb8a194ead3cd48a7e34197747aa80, type: 2}
+  View: {fileID: 3009253136841519606}
+  AimCamera: {fileID: 4107623149519326964}
+  Movement: {fileID: 3526567253861729519}
+  Health: {fileID: 7919105622051313970}
+  ThirdPerson: {fileID: 2069908400550461599}
+  TracerMaterial: {fileID: 2100000, guid: 21023cb789679df4bb1dac7262188d80, type: 2}
+  HitMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  ImpactDecal: {fileID: 2579880927586658172, guid: 95f298ee6c1848d40a8ddc65a21ee813, type: 3}
+  BloodDecal: {fileID: 8766102631749829754, guid: ef6dcddd4d12c4c49ad7a73332a23a64, type: 3}
+  BloodParticle: {fileID: 443326846850504367, guid: 455ce9a52eb9ccd408e4a30ff04890ed, type: 3}
+  MuzzleParticle: {fileID: 946587064325245398, guid: 5409d0f0825c6b24386b9b7b566f82aa, type: 3}
+  ImpactParticle: {fileID: 9031741309944124696, guid: a9d14368dbd9fad4499a199de50c7c8b, type: 3}
+  BloodDecalLifetime: 25
+  PartialReload: 1
+  ScaleFallbackReloadTime: 1
+  AmmoLeft: 5
+  AmmoRight: 5
+  Reloading: 0
+--- !u!1 &5410813424367705884 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7419337934766274506, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+  m_PrefabInstance: {fileID: 3306164044993980630}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7491275732515819536 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5338877960924756166, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+  m_PrefabInstance: {fileID: 3306164044993980630}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5324066347128405339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8857e61eaaa74f42a21da9eb1007825, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Player.PlayerInputReader
+--- !u!114 &8454275177621124716 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6391246505571425978, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+  m_PrefabInstance: {fileID: 3306164044993980630}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5324066347128405339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a94915b045780b3458a0a8d587811c47, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Player.PlayerRespawnGuard
+--- !u!4 &8687086787886121017 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6156246722226546927, guid: ff51b67835d14f542afb4d633567e936, type: 3}
+  m_PrefabInstance: {fileID: 3306164044993980630}
+  m_PrefabAsset: {fileID: 0}

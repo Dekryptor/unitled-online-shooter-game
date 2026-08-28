@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a01535cf7aff274aa184b6341deac4d, type: 3}
+  m_Name: Revolver
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Weapons.WeaponConfig
+  DisplayName: Revolver
+  BodyDamage: 25
+  HeadDamage: 50
+  Range: 8192
+  FireInterval: 0.35
+  MagazineSize: 10
+  ReloadTime: 2.6
+  CrouchedStillSpread: 0
+  StandingStillSpread: 0.4
+  RunningSpread: 1.6
+  AirborneSpread: 2.8
+  SpreadSaturationSpeed: 400
+  SpreadPerShot: 0.5
+  SpreadRecovery: 3
+  MaxSpread: 6
+  RecoilPitch: 2.2
+  RecoilYaw: 0.5
+  RecoilRecovery: 14
+  ShakeAmplitude: 1.4
+  ShakeDuration: 0.12
+  TracerColor: {r: 6.5, g: 4.6, b: 1.1, a: 1}
+  TracerWidth: 1.4
+  TracerLifetime: 0.1

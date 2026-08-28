@@ -1,0 +1,55 @@
+# ---- Unity ----
+/My project/Library/
+/My project/Temp/
+/My project/Obj/
+/My project/obj/
+/My project/Build/
+/My project/Builds/
+/My project/Logs/
+/My project/UserSettings/
+/My project/MemoryCaptures/
+/My project/Recordings/
+/My project/.vs/
+/My project/[Aa]ssets/AssetStoreTools*
+/My project/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Unity tarafindan uretilen proje dosyalari
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Crash / burst
+sysinfo.txt
+*.stackdump
+crashlytics-build.properties
+*_BurstDebugInformation_DoNotShip/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# ---- Bu projeye ozel ----
+# graphify bilgi grafigi (uretilen, 1.2 GB)
+/graphify-out/
+
+# Calismayan CS:Source (BSP v20) haritalari - importer okuyamiyor, 245 MB
+/My project/Assets/Maps/cssource maps/
+/My project/Assets/Maps/cssource maps.meta
+
+# Arsivlerden acilmis ara dosyalar (importer yeniden uretir), 318 MB.
+# Sadece materyallerin referans verdigi skybox tga'lari tutuluyor.
+/My project/Assets/Maps/_extracted/**
+!/My project/Assets/Maps/_extracted/**/
+!/My project/Assets/Maps/_extracted/**/gfx/env/*.tga
+!/My project/Assets/Maps/_extracted/**/gfx/env/*.tga.meta
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f91b00c1a7bc107468210f8ceece9d20, type: 3}
+  m_Name: dm_flycraft_final
+  m_EditorClassIdentifier: Assembly-CSharp::BhopGame.Maps.MapDefinition
+  SceneName: dm_flycraft_final
+  ScenePath: Assets/Scenes/CS16/dm_flycraft_final.unity
+  SceneAsset: {fileID: 102900000, guid: 58af8273fd90fd34490d52e4c5ebe3d8, type: 3}
+  DisplayName: flycraft final
+  Preview: {fileID: 0}
+  MovementPreset: {fileID: 11400000, guid: e59b1289b4657b14a9ee46a1709e166f, type: 2}
+  SpawnMode: 0
+  SpawnIndex: 0
+  ExplicitPosition: {x: 0, y: 0, z: 0}
+  ExplicitYaw: 0
+  SpawnHeightOffset: 0
+  SnapToGroundDistance: 256
+  UseTeamSpawns: 1
+  FirstTeam: 2
+  Mode: 1
+  CombatEnabled: 1
+  UseCustomKillY: 0
+  CustomKillY: -10000
+  KillYMargin: 512
+  AssignedZoneCount: 0
